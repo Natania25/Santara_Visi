@@ -1,0 +1,5 @@
+# Folder foto koleksi: tidak boleh menjalankan skrip dan tidak menampilkan daftar berkas
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar|php[0-9])$">
+    Require all denied
+</FilesMatch>

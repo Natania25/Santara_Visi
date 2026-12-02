@@ -1,0 +1,19 @@
+# Konfigurasi lokal dan rahasia
+/includes/kurator_config.php
+.env
+.env.*
+!.env.example
+
+# Folder dependency
+/vendor/
+/node_modules/
+
+# Pengaturan editor
+.vscode/
+
+# File sementara
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
