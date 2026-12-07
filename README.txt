@@ -7,7 +7,7 @@ CARA MENJALANKAN
 4. Buka http://localhost/Santara_Visi/
 
 HALAMAN
-  index.php, katalog.php, detail.php, pameran.php, layanan.php, keanggotaan.php (Pendaftaran Pengguna),
+  index.php, katalog.php, detail.php, pameran.php, keanggotaan.php (Pendaftaran Pengguna),
   tentang.php, bantuan.php (tautan di footer), login.php, kurator.php, tambah_koleksi.php
 
 AKUN ANGGOTA (pengunjung)

@@ -81,8 +81,6 @@ include 'layout/header.php';
         </table>
 
         <p class="aksi-metadata">
-            <a class="btn" href="unduh.php?id=<?= urlencode($k['nomor_inventaris']) ?>&amp;format=pdf">Unduh Metadata PDF</a>
-            <a class="btn" href="unduh.php?id=<?= urlencode($k['nomor_inventaris']) ?>">Unduh Metadata JSON</a>
             <a href="katalog.php">Kembali ke Katalog</a>
         </p>
         <?php

@@ -61,8 +61,7 @@ include 'layout/header.php';
         </table>
 
         <p>
-            <a class="btn" href="layanan.php">Hitung Denda Peminjaman</a>
-            <a href="katalog.php">Jelajahi Katalog</a>
+            <a class="btn" href="katalog.php">Jelajahi Katalog</a>
         </p>
     </section>
 <?php include 'layout/footer.php'; ?>

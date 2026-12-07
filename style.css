@@ -374,3 +374,8 @@ a.btn-hapus:hover { text-decoration: underline; }
 .form-container button.btn-bahaya:hover { background-color: #7f1d1d; }
 .aksi-konfirmasi { display: flex; align-items: center; gap: 16px; margin-top: 8px; }
 .aksi-konfirmasi button { width: auto !important; margin-top: 0 !important; padding: 10px 22px !important; }
+
+.wajib {
+    color: red;
+    font-weight: bold;
+}

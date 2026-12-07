@@ -3,8 +3,7 @@
 $judul_halaman = isset($judul_halaman) ? $judul_halaman : 'Beranda';
 $menu_aktif    = isset($menu_aktif) ? $menu_aktif : '';
 
-// Halaman Bantuan & Kontak menandai menu Layanan
-$menu_nav = ($menu_aktif === 'bantuan') ? 'layanan' : $menu_aktif;
+$menu_nav = $menu_aktif;
 
 $kata_header = (isset($_GET['q']) && is_string($_GET['q'])) ? trim($_GET['q']) : '';
 
@@ -12,7 +11,6 @@ $kata_header = (isset($_GET['q']) && is_string($_GET['q'])) ? trim($_GET['q']) :
 $menu = [
     'beranda' => ['index.php',   'Beranda'],
     'koleksi' => ['katalog.php', 'Katalog / Koleksi Seni'],
-    'layanan' => ['layanan.php', 'Layanan'],
     'anggota' => ['keanggotaan.php', 'Pendaftaran Pengguna'],
     'tentang' => ['tentang.php', 'Tentang Kami'],
 ];

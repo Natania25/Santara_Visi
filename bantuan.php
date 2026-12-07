@@ -17,11 +17,7 @@ include 'layout/header.php';
         <h3>Bagaimana cara mencari koleksi?</h3>
         <p>Ketik judul, seniman, atau kategori pada kolom pencarian di header pada halaman
            <a href="katalog.php">Katalog</a>.</p>
-        <h3>Bagaimana cara mengunduh metadata koleksi?</h3>
-        <p>Buka halaman detail koleksi, lalu pilih Unduh Metadata PDF atau Unduh Metadata JSON.</p>
         <h3>Bagaimana cara mendaftar sebagai anggota?</h3>
         <p>Isi formulir pada menu <a href="keanggotaan.php">Pendaftaran Pengguna</a>.</p>
-        <h3>Berapa denda keterlambatan pengembalian audio guide dan buku katalog?</h3>
-        <p>Perhitungan denda tersedia pada halaman <a href="layanan.php">Layanan Peminjaman</a>.</p>
     </section>
 <?php include 'layout/footer.php'; ?>

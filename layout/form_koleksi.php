@@ -5,36 +5,43 @@
         <form method="POST" action="<?= e($aksi_url) ?>" enctype="multipart/form-data">
             <?= csrf_field() ?>
 
-            <label for="nomor_inventaris">No. Inventaris</label>
+            <p class="helper-text">
+                Kolom bertanda <span class="wajib">*</span> wajib diisi.
+            </p>
+
+            <label for="nomor_inventaris">
+                 No. Inventaris<?php if ($mode !== 'edit'): ?>
+                <span class="wajib">*</span><?php endif; ?>
+            </label>
             <input type="text" id="nomor_inventaris" name="nomor_inventaris" value="<?= e($karya['nomor_inventaris']) ?>"
                    placeholder="INV-2026-011" maxlength="30" <?= $mode === 'edit' ? 'readonly' : 'required' ?>>
 
-            <label for="judul_koleksi">Judul Karya</label>
+           <label for="judul_koleksi">Judul Karya <span class="wajib">*</span></label>
             <input type="text" id="judul_koleksi" name="judul_koleksi" value="<?= e($karya['judul_koleksi']) ?>" maxlength="150" required>
 
-            <label for="seniman">Seniman</label>
+            <label for="seniman">Seniman <span class="wajib">*</span></label>
             <input type="text" id="seniman" name="seniman" value="<?= e($karya['seniman']) ?>" maxlength="100" required>
 
-            <label for="tahun_pembuatan">Tahun Pembuatan</label>
+            <label for="tahun_pembuatan">Tahun Pembuatan <span class="wajib">*</span></label>
             <input type="number" id="tahun_pembuatan" name="tahun_pembuatan" value="<?= e($karya['tahun_pembuatan']) ?>"
                    min="1000" max="<?= date('Y') ?>" required>
 
-            <label for="tahun_perolehan">Tahun Perolehan</label>
+            <label for="tahun_perolehan">Tahun Perolehan <span class="wajib">*</span></label>
             <input type="number" id="tahun_perolehan" name="tahun_perolehan" value="<?= e($karya['tahun_perolehan']) ?>"
                    min="1901" max="<?= date('Y') ?>" required>
 
-            <label for="id_kategori_koleksi">Kategori</label>
+            <label for="id_kategori_koleksi">Kategori <span class="wajib">*</span></label>
             <select id="id_kategori_koleksi" name="id_kategori_koleksi" required>
                 <?php foreach ($kategori as $id_kat => $nama_kat): ?>
                     <option value="<?= (int)$id_kat ?>"<?= (int)$karya['id_kategori_koleksi'] === (int)$id_kat ? ' selected' : '' ?>><?= e($nama_kat) ?></option>
                 <?php endforeach; ?>
             </select>
 
-            <label for="medium">Medium / Teknik</label>
+            <label for="medium">Medium / Teknik <span class="wajib">*</span></label>
             <input type="text" id="medium" name="medium" value="<?= e($karya['medium']) ?>"
                    placeholder="Cat minyak di atas kanvas" maxlength="100" required>
 
-            <label for="ruang_pamer">Ruang Pamer</label>
+           <label for="ruang_pamer">Ruang Pamer <span class="wajib">*</span></label>
             <input type="text" id="ruang_pamer" name="ruang_pamer" value="<?= e($karya['ruang_pamer']) ?>"
                    placeholder="Ruang A - Abstrak" maxlength="60" required>
 
